@@ -1,0 +1,11 @@
+Reference ID,Applicant Name,Model Name,Predicted Risk,Confidence,Probabilities,Created At
+APP-2026-E48367,Prediction Test Applicant,Random Forest - German Credit-like Synthetic Sample,High Risk,0.57,"{""High Risk"": 0.5711, ""Low Risk"": 0.161, ""Medium Risk"": 0.268}",2026-11-22 17:07:37
+APP-2026-E4BE5B,Alex Mercer,Random Forest - Sample Credit Risk,High Risk,0.82,"{""High Risk"": 0.82, ""Low Risk"": 0.15, ""Medium Risk"": 0.03}",2026-11-22 08:09:20
+APP-2026-141904,Alex Mercer,Gradient Boosting - Sample Credit Risk,High Risk,0.50,"{""High Risk"": 0.5, ""Low Risk"": 0.0, ""Medium Risk"": 0.5}",2026-11-22 07:50:40
+APP-2026-2D7E63,Alex Mercer,Gradient Boosting - Sample Credit Risk,High Risk,0.60,"{""High Risk"": 0.5952, ""Low Risk"": 0.4047, ""Medium Risk"": 0.0001}",2026-11-22 07:47:32
+APP-2026-2083C0,Alex Mercer,Gradient Boosting - Sample Credit Risk,High Risk,0.98,"{""High Risk"": 0.9849, ""Low Risk"": 0.0069, ""Medium Risk"": 0.0082}",2026-11-22 07:47:10
+APP-2026-456D61,Marcus Chen (Moderate Exposure),Gradient Boosting - Sample Credit Risk,High Risk,1.00,"{""High Risk"": 1.0, ""Low Risk"": 0.0, ""Medium Risk"": 0.0}",2026-11-22 07:12:00
+APP-2026-3C9F05,Marcus Chen (Moderate Exposure),Gradient Boosting - Sample Credit Risk,High Risk,0.60,"{""High Risk"": 0.5952, ""Low Risk"": 0.4047, ""Medium Risk"": 0.0001}",2026-11-22 07:10:32
+APP-2026-113261,Dr. Elena Vance (Prime Borrower),Gradient Boosting - Sample Credit Risk,High Risk,0.60,"{""High Risk"": 0.5952, ""Low Risk"": 0.4047, ""Medium Risk"": 0.0001}",2026-11-22 07:10:21
+APP-2026-7C9943,Alex Mercer,Gradient Boosting - Sample Credit Risk,High Risk,1.00,"{""High Risk"": 0.9998, ""Low Risk"": 0.0, ""Medium Risk"": 0.0002}",2026-11-22 06:45:20
+APP-2026-E15372,Alex Mercer,Gradient Boosting - Sample Credit Risk,High Risk,0.95,"{""High Risk"": 0.9548, ""Low Risk"": 0.0435, ""Medium Risk"": 0.0017}",2026-11-22 06:44:37
